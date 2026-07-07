@@ -1,10 +1,10 @@
-<h1 align="center">Hi 👋, I'm Jayashree P</h1>
+<h1 align="center">Hi, I'm Jayashree P</h1>
 
 <h3 align="center">Aspiring Software Developer | AI & ML Enthusiast | Full Stack Learner | Data Analytics</h3>
 
 ---
 
-## 👩‍💻 About Me
+## About Me
 
 I am an aspiring **Software Developer** passionate about **Artificial Intelligence, Machine Learning, Full Stack Development, and Data Analytics**.
 
@@ -12,20 +12,20 @@ Currently pursuing my **Bachelor of Engineering in Computer Science and Engineer
 
 I strongly believe in learning through practical implementation by developing projects, exploring emerging technologies, and continuously improving my programming and problem-solving skills.
 
-🎯 **Career Goal:** Software Developer | AI Engineer | Full Stack Developer
+**Career Goal:** Software Developer | AI Engineer | Full Stack Developer
 
 ---
 
-## 📌 Information
+## Information
 
-- 📍 **Location:** Palani, Tamil Nadu, India
-- 🎓 **Degree:** B.E. Computer Science & Engineering (AI & ML)
-- 💻 **Interests:** AI • Machine Learning • Data Analytics • Full Stack Development
-- 🌱 **Currently Learning:** Spring Boot, Advanced Java, NLP, System Design
+- **Location:** Palani, Tamil Nadu, India
+- **Degree:** B.E. Computer Science & Engineering (AI & ML)
+- **Interests:** AI • Machine Learning • Data Analytics • Full Stack Development
+- **Currently Learning:** Spring Boot, Advanced Java, NLP, System Design
 
 ---
 
-# 💻 Tech Stack
+# Tech Stack
 
 ### Programming Languages
 
@@ -61,26 +61,26 @@ I strongly believe in learning through practical implementation by developing pr
 
 ---
 
-# 🚀 Featured Project
+# Featured Project
 
-## 🎤 AI Mock Interview System
+## AI Mock Interview System
 
 An AI-powered interview preparation platform that enables users to practice **Technical and HR interviews** using voice interaction and receive intelligent feedback.
 
-### ✨ Features
+### Features
 
-- 🎯 Technical & HR Interview Questions
-- 🎙️ Speech-to-Text Integration
-- 🧠 NLP-Based Answer Evaluation
-- 📊 Performance Score
-- 💡 AI Feedback & Suggestions
-- 📈 Interview Readiness Tracking
+- Technical & HR Interview Questions
+- Speech-to-Text Integration
+- NLP-Based Answer Evaluation
+- Performance Score
+- AI Feedback & Suggestions
+- Interview Readiness Tracking
 
 ---
 
-# 💼 Internship Experience
+# Internship Experience
 
-## 📊 Data Analytics Intern | ETS Academy
+## Data Analytics Intern | ETS Academy
 
 - Cleaned and analyzed 1000+ real-world records.
 - Used Python and SQL for preprocessing and analysis.
@@ -89,7 +89,7 @@ An AI-powered interview preparation platform that enables users to practice **Te
 
 ---
 
-## 🤖 Artificial Intelligence Intern | amasQIS.ai
+## Artificial Intelligence Intern | amasQIS.ai
 
 - Worked on real-world AI & Machine Learning datasets.
 - Performed preprocessing and feature engineering.
@@ -98,7 +98,7 @@ An AI-powered interview preparation platform that enables users to practice **Te
 
 ---
 
-# 🌱 Currently Learning
+# Currently Learning
 
 - Advanced Java
 - Spring Boot
@@ -110,7 +110,7 @@ An AI-powered interview preparation platform that enables users to practice **Te
 
 ---
 
-# 📫 Connect With Me
+# Connect With Me
 
 <p align="left">
 
@@ -136,6 +136,7 @@ An AI-powered interview preparation platform that enables users to practice **Te
 
 <h3 align="center">
 
-💡 *"Every line of code is a step toward innovation, learning, and creating impactful solutions."*
+*"Every line of code is a step toward innovation, learning, and creating impactful solutions."*
 
 </h3>
+```
